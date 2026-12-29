@@ -4,9 +4,23 @@
 
 ### Spliit Cloud, directly on Android
 
-A lightweight Android application based on a **Trusted Web Activity (TWA)** that lets you use [Spliit Cloud](https://spliit.cloud) as an Android app.
+A lightweight Android application based on a **Trusted Web Activity (TWA)** that lets you use Spliit Cloud as an Android app.
 
-[Open Spliit Cloud](https://spliit.cloud) · [Spliit Cloud repository](https://github.com/antonio-ivanovski/spliit-cloud/)
+</div>
+
+<div align="center">
+
+[![Latest release](https://img.shields.io/github/v/release/bywilfried/Spliit-Cloud-Companion?label=Latest%20release)](https://github.com/bywilfried/Spliit-Cloud-Companion/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-APK-blue)](https://github.com/bywilfried/Spliit-Cloud-Companion/releases/latest)
+![Android 6.0+ (API 23)](https://img.shields.io/badge/Android-6.0%2B-3ddc84)
+[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
+[![Add to Obtainium](https://img.shields.io/badge/Obtainium-Add%20app-3949ab)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/bywilfried/Spliit-Cloud-Companion)
+[![Add F-Droid / Neo Store repository](https://img.shields.io/badge/F--Droid%20%2F%20Neo%20Store-Add%20repository-287b45)](https://fdroid.link/#https://bywilfried-fdroid.netlify.app/fdroid/repo?fingerprint=45856715E3E255BF1C2347FD9AE9C6E660208785635F514634787F944B843C1F)
+
+[Explore the source](https://github.com/bywilfried/Spliit-Cloud-Companion/tree/main) · [Releases](https://github.com/bywilfried/Spliit-Cloud-Companion/releases) · [Report an issue](https://github.com/bywilfried/Spliit-Cloud-Companion/issues) · [☕ Support development](https://buymeacoffee.com/bywilfried)
+
+[Other apps](https://apps.bywilfried.fr)
 
 </div>
 
@@ -14,7 +28,7 @@ A lightweight Android application based on a **Trusted Web Activity (TWA)** that
 
 ## About
 
-**Spliit Cloud Companion** is a companion Android application that provides access to the **Spliit Cloud** instance hosted at **https://spliit.cloud**.
+**Spliit Cloud Companion** is a companion Android application that provides access to the **Spliit Cloud** instance.
 
 The project is built as a **Trusted Web Activity (TWA)**. The Android application does not reimplement Spliit Cloud. Instead, it provides a dedicated Android container that displays the web application directly in a full-screen experience.
 
@@ -109,7 +123,5 @@ The **Spliit Cloud** web application is a separate project. All credit for Splii
 <div align="center">
 
 **Spliit Cloud in your pocket.**
-
-[🌐 spliit.cloud](https://spliit.cloud) · [💻 Spliit Cloud on GitHub](https://github.com/antonio-ivanovski/spliit-cloud/)
 
 </div>
