@@ -20,7 +20,7 @@ A lightweight Android application based on a **Trusted Web Activity (TWA)** that
 
 [Explore the source](https://github.com/bywilfried/Spliit-Cloud-Companion/tree/main) · [Releases](https://github.com/bywilfried/Spliit-Cloud-Companion/releases) · [Report an issue](https://github.com/bywilfried/Spliit-Cloud-Companion/issues) · [☕ Support development](https://buymeacoffee.com/bywilfried)
 
-[Other apps](https://apps.bywilfried.fr)
+[Verify APK](#apk-signature-verification) · [Privacy policy](PRIVACY.md) · [Other apps](https://apps.bywilfried.fr)
 
 </div>
 
@@ -76,43 +76,39 @@ Trust between the Android application and the web domain is established through 
 
 ## APK signature verification
 
-Official release APKs are signed with the **Spliit Cloud Companion** signing certificate.
+**Official release package:** `cloud.spliit.companion.twa`
 
-You can verify that an APK was signed with the expected certificate by comparing its certificate fingerprint with the values below.
-
-**Certificate SHA-256**
+**SHA-256 signing certificate fingerprint:**
 
 ```text
 4B:64:EB:C7:EB:E7:F7:0C:26:3C:68:1D:43:86:C9:CD:7B:39:9B:1D:24:5D:16:BC:CC:47:35:42:F5:BF:D5:2F
 ```
 
-**Certificate SHA-1**
+With the Android SDK Build Tools installed, check the signature of your downloaded APK (replace the example filename with its actual local filename):
+
+```bash
+apksigner verify --verbose --print-certs "app.apk"
+```
+
+Verify that the command succeeds and that the SHA-256 certificate digest matches the expected value above. The signing certificate fingerprint remains the same while the same signing key is used; the SHA-256 checksum of the APK file itself generally changes with each build. This fingerprint is for the official release package, not the F-Droid repository signing certificate. Debug builds may have different signing keys.
+
+Reference: [Published F-Droid catalogue manifest](https://github.com/bywilfried/fdroid-repo/blob/netlify/fdroid/repo/catalog-manifest.json) (1.0.0).
+
+**Certificate SHA-1 (for reference):**
 
 ```text
 73:61:6B:DC:FC:12:7F:8F:04:E6:4A:A6:0C:06:46:70:BA:23:08:14
 ```
 
-To inspect an APK with the Android SDK build tools:
+For APKs with a JAR/v1 signature, Java's `keytool -printcert -jarfile app.apk` can also inspect that certificate. Use `apksigner` for Android APK signature verification.
 
-```bash
-apksigner verify --verbose --print-certs app-release.apk
-```
-
-You can also inspect the signing certificate with Java's `keytool`:
-
-```bash
-keytool -printcert -jarfile app-release.apk
-```
-
-The **certificate fingerprint should remain the same across releases** as long as the same signing key is used.
-
-For reference, the SHA-256 checksum of the currently verified APK build is:
+**SHA-256 file checksum of the verified version 1.0.0 APK only:**
 
 ```text
 89b8336cec45e83dca2be96f46ccc2bfa49728dc209635947b2a1caa86d89410
 ```
 
-Unlike the signing-certificate fingerprint, the APK file checksum changes whenever the APK contents change, so it is specific to that exact build.
+This checksum identifies that exact APK file, not the permanent signing identity.
 
 ## Credits
 
